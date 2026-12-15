@@ -1,0 +1,14 @@
+#InelliJ IDEA
+.idea
+*.iml
+#Gradle
+.gradle
+build/
+#Maven
+target/
+#Compiled files
+*.class
+out/
+#OS files
+.DS_Store
+Thumds.db
