@@ -40,10 +40,10 @@ Constraints:
 fun main() {
     print("Enter the first number: ")
     val firstList = makeListNode(readln())
-    printListNode(firstList)
+    //printListNode(firstList)
     print("Enter the second number: ")
     val secondList = makeListNode(readln())
-    printListNode(secondList)
+    //printListNode(secondList)
     val resultList = Solution().addTwoNumbers(firstList, secondList)
     printListNode(resultList)
 }
