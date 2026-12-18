@@ -49,16 +49,17 @@ fun main() {
 }
 
 private fun makeListNode(digits: String): ListNode? {
-    var tail: ListNode? = null
+    var head: ListNode? = null
     for (digit in digits) {
         val tmp = ListNode(digit.digitToInt())
-        if (tail == null) {
-            tail = tmp
+        if (head == null) {
+            head = tmp
         } else {
-            tmp.next = tail
-            tail = tmp}
+            tmp.next = head
+            head = tmp
+        }
     }
-    return tail
+    return head
 }
 
 private fun printListNode(list: ListNode?) {
