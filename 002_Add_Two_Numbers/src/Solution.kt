@@ -1,7 +1,7 @@
 class Solution {
     fun addTwoNumbers(l1: ListNode?, l2: ListNode?): ListNode? {
-        var resultList: ListNode? = null    // contains the reference to the list entry node
-        var resultTail: ListNode? = null    // the head of a number
+        var dummy = ListNode(0)    // contains the reference to the list entry node
+        var tail = dummy
         var ref1 = l1
         var ref2 = l2
         var carry = 0
@@ -10,19 +10,12 @@ class Solution {
             var sum = (ref1?.`val` ?: 0) + (ref2?.`val` ?: 0) + carry
             carry = sum / 10
             // do list
-            val tmpNode = ListNode(sum % 10)
-            if (resultList == null) {
-                resultList = tmpNode
-                resultTail = resultList
-            }
-            else {
-                resultTail!!.next = tmpNode
-                resultTail = tmpNode
-            }
+            tail.next = ListNode(sum % 10)
+            tail = tail.next!!
             // next step
             ref1 = ref1?.next
             ref2 = ref2?.next
         }
-        return resultList
+        return dummy.next
     }
 }
